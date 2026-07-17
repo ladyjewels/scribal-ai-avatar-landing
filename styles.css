@@ -319,10 +319,12 @@ details p { margin-top: 12px; color: var(--muted); }
   margin-top: 8px;
 }
 .thanks {
-  padding: 120px 0;
+  padding: 90px 0 20px;
   text-align: center;
 }
-.thanks p { color: var(--muted); max-width: 480px; margin: 0 auto 30px; }
+.thanks p { color: var(--muted); max-width: 480px; margin: 0 auto; }
+
+.calendly-section { padding: 20px 0 40px; }
 
 @media (max-width: 560px) {
   .two-col { grid-template-columns: 1fr; }

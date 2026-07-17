@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discovery Call Intake — Scribal Tech Services</title>
+<meta name="description" content="Tell us about your video needs before our call so we can go straight to the details.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">Scribal <span>Tech Services</span></div>
+    <nav>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom: 40px;">
+    <div class="wrap">
+      <p class="eyebrow">Before we talk</p>
+      <h1>Let's skip the small talk<br><span>and get straight to your plan.</span></h1>
+      <p class="lede">
+        Fill this out before our call and we'll come prepared with a recommendation
+        already built around your situation &mdash; no back-and-forth needed, just a
+        decision to make together.
+      </p>
+    </div>
+  </section>
+
+  <section class="intake-form">
+    <div class="wrap wrap-narrow">
+      <form name="discovery-intake" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+        <input type="hidden" name="form-name" value="discovery-intake" />
+        <p class="hidden-field" aria-hidden="true">
+          <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+        </p>
+
+        <div class="field-group">
+          <label for="name">Your name *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="field-group">
+          <label for="business">Business / ministry name *</label>
+          <input type="text" id="business" name="business" required>
+        </div>
+
+        <div class="two-col">
+          <div class="field-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone">
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="purpose">What's this video for? *</label>
+          <select id="purpose" name="purpose" required>
+            <option value="" disabled selected>Choose one</option>
+            <option value="promo">Promotions / launches</option>
+            <option value="teaching">Teaching / course content</option>
+            <option value="outreach">Outreach / personalized messages</option>
+            <option value="social">Ongoing social content</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="volume">How many videos per month do you think you'll need? *</label>
+          <select id="volume" name="volume" required>
+            <option value="" disabled selected>Choose one</option>
+            <option value="1-4">1&ndash;4 (Starter)</option>
+            <option value="5-8">5&ndash;8 (Creator)</option>
+            <option value="9-16">9&ndash;16 (Studio)</option>
+            <option value="not-sure">Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="avatar-status">Do you already have a photo or HeyGen avatar ready? *</label>
+          <select id="avatar-status" name="avatar-status" required>
+            <option value="" disabled selected>Choose one</option>
+            <option value="existing-avatar">I already have a HeyGen avatar</option>
+            <option value="have-photo">I have a good photo ready to use</option>
+            <option value="need-photo">I'll need to take/find one</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="outfits">Do you want multiple outfits/looks for different content?</label>
+          <select id="outfits" name="outfits">
+            <option value="" disabled selected>Choose one</option>
+            <option value="one-look">Just one look is fine</option>
+            <option value="multiple-looks">Yes, multiple outfits/scenes</option>
+            <option value="not-sure">Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="challenge">What's the biggest reason video hasn't been happening consistently?</label>
+          <textarea id="challenge" name="challenge" rows="4"></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="availability">Best days/times for a call</label>
+          <input type="text" id="availability" name="availability" placeholder="e.g. weekday afternoons, Tuesdays/Thursdays">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-large">Submit &amp; request a call</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Scribal Tech Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

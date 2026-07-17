@@ -278,6 +278,56 @@ details p { margin-top: 12px; color: var(--muted); }
   color: var(--muted);
 }
 
+/* Intake form */
+.wrap-narrow { max-width: 640px; }
+.intake-form { padding: 20px 0 90px; }
+.hidden-field { position: absolute; left: -9999px; }
+.field-group { margin-bottom: 22px; }
+.field-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  margin-bottom: 8px;
+}
+.field-group input,
+.field-group select,
+.field-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: var(--card);
+  color: var(--ink);
+}
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.intake-form button[type="submit"] {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+}
+.thanks {
+  padding: 120px 0;
+  text-align: center;
+}
+.thanks p { color: var(--muted); max-width: 480px; margin: 0 auto 30px; }
+
+@media (max-width: 560px) {
+  .two-col { grid-template-columns: 1fr; }
+}
+
 /* Responsive */
 @media (max-width: 860px) {
   nav { gap: 16px; }

@@ -278,6 +278,16 @@ details p { margin-top: 12px; color: var(--muted); }
   color: var(--muted);
 }
 
+/* Legal pages */
+.legal-doc { padding: 70px 0 90px; }
+.legal-doc h1 { margin-bottom: 6px; }
+.legal-date { color: var(--muted); font-size: 0.9rem; margin-bottom: 34px; }
+.legal-doc h2 { font-size: 1.15rem; margin-top: 2em; }
+.legal-doc ul { padding-left: 22px; }
+.legal-doc li { margin-bottom: 8px; }
+.site-footer p { margin: 0 0 6px; }
+.site-footer a { color: var(--muted); text-decoration: underline; }
+
 /* Intake form */
 .wrap-narrow { max-width: 640px; }
 .intake-form { padding: 20px 0 90px; }

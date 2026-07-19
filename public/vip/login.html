@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Dashboard — Sign In</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../vip.css">
+</head>
+<body>
+
+<header class="site-header vip-header">
+  <div class="wrap header-inner">
+    <div class="logo">Scribal <span>Tech Services</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="vip-hero wrap">
+    <p class="vip-tag">VIP Dashboard</p>
+    <h1>Sign in</h1>
+    <p class="vip-goal" id="vip-login-sub">Enter the password you were given to view your dashboard.</p>
+  </section>
+
+  <section class="vip-section wrap">
+    <div class="vip-card" style="max-width: 420px; margin: 0 auto;">
+      <form id="vip-login-form">
+        <div class="field-group">
+          <label for="vip-password">Password</label>
+          <input type="password" id="vip-password" name="password" required autofocus>
+        </div>
+        <p id="vip-login-error" style="color:#a33; display:none; margin-bottom: 14px;"></p>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign in</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Scribal Tech Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const params = new URLSearchParams(location.search);
+const client = params.get('client') || '';
+
+if (!client) {
+  document.getElementById('vip-login-sub').textContent = 'This link is missing your client code — check the link your consultant sent you.';
+  document.getElementById('vip-login-form').style.display = 'none';
+}
+
+document.getElementById('vip-login-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const password = document.getElementById('vip-password').value;
+  const errorEl = document.getElementById('vip-login-error');
+  errorEl.style.display = 'none';
+
+  try {
+    const res = await fetch('/api/vip-login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'include',
+      body: JSON.stringify({ client, password }),
+    });
+
+    if (res.ok) {
+      location.href = `dashboard.html?client=${encodeURIComponent(client)}`;
+      return;
+    }
+
+    const data = await res.json().catch(() => ({}));
+    errorEl.textContent = data.error || 'Sign in failed. Please try again.';
+    errorEl.style.display = 'block';
+  } catch (err) {
+    errorEl.textContent = 'Something went wrong. Please try again.';
+    errorEl.style.display = 'block';
+  }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[functions."vip-login"]
+  included_files = ["netlify/functions/clients.json"]
+
+[functions."vip-data"]
+  included_files = ["netlify/functions/data/*.json"]
+
+[[redirects]]
+  from = "/api/vip-login"
+  to = "/.netlify/functions/vip-login"
+  status = 200
+
+[[redirects]]
+  from = "/api/vip-data"
+  to = "/.netlify/functions/vip-data"
+  status = 200
+
+[[redirects]]
+  from = "/api/vip-logout"
+  to = "/.netlify/functions/vip-logout"
+  status = 200

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../vip.css">
+</head>
+<body>
+
+<header class="site-header vip-header">
+  <div class="wrap header-inner">
+    <div class="logo">Scribal <span>Tech Services</span></div>
+    <nav>
+      <a href="#" id="vip-logout-link" class="btn btn-small btn-ghost">Log out</a>
+    </nav>
+  </div>
+</header>
+
+<main id="vip-main" style="display:none;">
+
+  <section class="vip-hero wrap">
+    <p class="vip-tag">VIP Dashboard</p>
+    <h1 id="vip-client-name"></h1>
+    <p class="vip-goal" id="vip-goal"></p>
+  </section>
+
+  <section class="vip-section wrap">
+    <div class="vip-grid">
+      <div class="vip-card">
+        <p class="vip-card-label">Today's Session</p>
+        <p class="vip-date" id="vip-today-date"></p>
+        <p id="vip-today-summary"></p>
+        <a href="#" id="vip-replay-link" class="btn btn-outline" target="_blank" rel="noopener">Watch the replay</a>
+      </div>
+      <div class="vip-card">
+        <p class="vip-card-label">Next Session</p>
+        <p class="vip-date" id="vip-next-date"></p>
+        <p id="vip-next-note"></p>
+        <a href="#" id="vip-next-link" class="btn btn-outline" target="_blank" rel="noopener">Scheduling link</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vip-roadmap wrap">
+    <h2>Your Roadmap</h2>
+    <div class="roadmap-steps" id="vip-roadmap-steps"></div>
+  </section>
+
+  <section class="vip-checklist wrap">
+    <h2>Watch Before Next Session</h2>
+    <p class="section-sub">Checked items are saved on this device — check things off as you go.</p>
+    <div class="checklist-items" id="vip-checklist-items"></div>
+  </section>
+
+</main>
+
+<section id="vip-loading" class="vip-hero wrap">
+  <p class="vip-goal">Loading your dashboard&hellip;</p>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Scribal Tech Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const params = new URLSearchParams(location.search);
+const client = params.get('client') || '';
+
+function goToLogin() {
+  location.href = `login.html?client=${encodeURIComponent(client)}`;
+}
+
+if (!client) {
+  goToLogin();
+}
+
+document.getElementById('vip-logout-link').addEventListener('click', async (e) => {
+  e.preventDefault();
+  await fetch('/api/vip-logout', { method: 'POST', credentials: 'include' });
+  goToLogin();
+});
+
+async function loadDashboard() {
+  let res;
+  try {
+    res = await fetch(`/api/vip-data?client=${encodeURIComponent(client)}`, { credentials: 'include' });
+  } catch (e) {
+    document.getElementById('vip-loading').querySelector('p').textContent = 'Could not reach the server. Please try again.';
+    return;
+  }
+
+  if (res.status === 401) {
+    goToLogin();
+    return;
+  }
+
+  if (!res.ok) {
+    document.getElementById('vip-loading').querySelector('p').textContent = 'Could not load this dashboard.';
+    return;
+  }
+
+  const dashboardData = await res.json();
+  render(dashboardData);
+  document.getElementById('vip-loading').style.display = 'none';
+  document.getElementById('vip-main').style.display = 'block';
+}
+
+function render(dashboardData) {
+  document.title = `VIP Dashboard — ${dashboardData.clientName}`;
+  document.getElementById('vip-client-name').textContent = dashboardData.clientName;
+  document.getElementById('vip-goal').textContent = dashboardData.goal;
+
+  document.getElementById('vip-today-date').textContent = dashboardData.today.date;
+  document.getElementById('vip-today-summary').textContent = dashboardData.today.summary;
+  document.getElementById('vip-replay-link').href = dashboardData.today.replayLink;
+
+  document.getElementById('vip-next-date').textContent = dashboardData.nextSession.date;
+  document.getElementById('vip-next-note').textContent = dashboardData.nextSession.note;
+  document.getElementById('vip-next-link').href = dashboardData.nextSession.schedulingLink;
+
+  const roadmapEl = document.getElementById('vip-roadmap-steps');
+  roadmapEl.innerHTML = '';
+  dashboardData.roadmap.forEach((step, i) => {
+    const statusLabel = { done: 'Done', current: 'In Progress', upcoming: 'Upcoming' }[step.status] || step.status;
+
+    const div = document.createElement('div');
+    div.className = `roadmap-step is-${step.status}`;
+
+    const dot = document.createElement('div');
+    dot.className = 'roadmap-dot';
+    dot.innerHTML = step.status === 'done' ? '&#10003;' : String(i + 1);
+
+    const content = document.createElement('div');
+    content.className = 'roadmap-content';
+
+    const statusEl = document.createElement('span');
+    statusEl.className = 'roadmap-status';
+    statusEl.textContent = statusLabel;
+
+    const h3 = document.createElement('h3');
+    h3.textContent = step.phase;
+
+    const p = document.createElement('p');
+    p.textContent = step.notes;
+
+    content.append(statusEl, h3, p);
+    div.append(dot, content);
+    roadmapEl.appendChild(div);
+  });
+
+  const storageKey = `vip-checklist:${client}`;
+  let savedState = {};
+  try { savedState = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch (e) { savedState = {}; }
+
+  const checklistEl = document.getElementById('vip-checklist-items');
+  checklistEl.innerHTML = '';
+  dashboardData.checklist.forEach((item, i) => {
+    const isChecked = savedState[i] !== undefined ? savedState[i] : item.done;
+
+    const row = document.createElement('label');
+    row.className = 'checklist-item' + (isChecked ? ' is-checked' : '');
+
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.checked = isChecked;
+
+    const body = document.createElement('span');
+    body.className = 'checklist-item-body';
+
+    const typeEl = document.createElement('span');
+    typeEl.className = 'checklist-item-type';
+    typeEl.textContent = item.type;
+
+    const link = document.createElement('a');
+    link.href = item.link;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = item.label;
+
+    body.append(typeEl, document.createElement('br'), link);
+    row.append(checkbox, body);
+
+    checkbox.addEventListener('change', () => {
+      savedState[i] = checkbox.checked;
+      localStorage.setItem(storageKey, JSON.stringify(savedState));
+      row.classList.toggle('is-checked', checkbox.checked);
+    });
+
+    checklistEl.appendChild(row);
+  });
+}
+
+if (client) {
+  loadDashboard();
+}
+</script>
+
+</body>
+</html>

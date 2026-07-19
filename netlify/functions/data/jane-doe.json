@@ -1,0 +1,30 @@
+{
+  "clientName": "Jane Doe",
+  "goal": "Launch a repeatable AI-presenter video system so Jane can publish 2 on-brand videos a week without ever picking up a camera.",
+
+  "today": {
+    "date": "July 17, 2026",
+    "summary": "We reviewed Jane's first batch of 4 videos, locked in her Tuesday/Thursday outfit rotation, and mapped her August content calendar around the fall product launch.",
+    "replayLink": "https://example.com/replays/jane-doe-2026-07-17"
+  },
+
+  "nextSession": {
+    "date": "July 31, 2026, 2:00 PM CST",
+    "note": "Bring 3-5 topics or rough scripts for August so we can batch the next round together.",
+    "schedulingLink": "https://calendly.com/shelbyfrederick/30min"
+  },
+
+  "roadmap": [
+    { "phase": "Phase 1: Avatar & Voice Setup", "status": "done", "notes": "Avatar trained from headshot, voice cloned, brand style confirmed." },
+    { "phase": "Phase 2: First Batch Production", "status": "done", "notes": "First 4 videos delivered and approved." },
+    { "phase": "Phase 3: Content Calendar & Batching", "status": "current", "notes": "Building the August batch around the fall product launch; outfit rotation locked in for weekday posts." },
+    { "phase": "Phase 4: Scale to Weekly Cadence", "status": "upcoming", "notes": "Move to a standing weekly batch so video becomes a non-decision." }
+  ],
+
+  "checklist": [
+    { "type": "Training", "label": "Writing a script that still sounds like you", "link": "https://example.com/trainings/script-voice", "done": true },
+    { "type": "Video", "label": "How we picked your outfit rotation (5 min)", "link": "https://example.com/trainings/outfit-rotation", "done": false },
+    { "type": "Resource", "label": "August content calendar template", "link": "https://example.com/resources/august-calendar", "done": false },
+    { "type": "Worksheet", "label": "Launch messaging worksheet — fill out before next session", "link": "https://example.com/resources/launch-worksheet", "done": false }
+  ]
+}

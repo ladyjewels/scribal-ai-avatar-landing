@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Dashboard — Client Name</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../vip.css">
+</head>
+<body>
+
+<header class="site-header vip-header">
+  <div class="wrap header-inner">
+    <div class="logo">Scribal <span>Tech Services</span></div>
+  </div>
+</header>
+
+<main>
+
+  <section class="vip-hero wrap">
+    <p class="vip-tag">VIP Dashboard</p>
+    <h1 id="vip-client-name">Client Name</h1>
+    <p class="vip-goal" id="vip-goal">Goal statement goes here.</p>
+  </section>
+
+  <section class="vip-section wrap">
+    <div class="vip-grid">
+      <div class="vip-card">
+        <p class="vip-card-label">Today's Session</p>
+        <p class="vip-date" id="vip-today-date"></p>
+        <p id="vip-today-summary"></p>
+        <a href="#" id="vip-replay-link" class="btn btn-outline" target="_blank" rel="noopener">Watch the replay</a>
+      </div>
+      <div class="vip-card">
+        <p class="vip-card-label">Next Session</p>
+        <p class="vip-date" id="vip-next-date"></p>
+        <p id="vip-next-note"></p>
+        <a href="#" id="vip-next-link" class="btn btn-outline" target="_blank" rel="noopener">Scheduling link</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="vip-roadmap wrap">
+    <h2>Your Roadmap</h2>
+    <div class="roadmap-steps" id="vip-roadmap-steps"></div>
+  </section>
+
+  <section class="vip-checklist wrap">
+    <h2>Watch Before Next Session</h2>
+    <p class="section-sub">Checked items are saved on this device — check things off as you go.</p>
+    <div class="checklist-items" id="vip-checklist-items"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year"></span> Scribal Tech Services. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+/*
+  VIP DASHBOARD DATA
+  ------------------
+  This object is the single source of truth for this client's dashboard —
+  it replaces the old Notion doc. After every session, update the fields
+  below (or hand a fresh transcript to Claude and ask it to update this
+  dashboard) and push the change. Nothing else in this file needs to change.
+*/
+const dashboardData = {
+  clientName: "Client Name",
+  goal: "The overarching goal we're working toward together, in one or two sentences.",
+
+  today: {
+    date: "Month Day, Year",
+    summary: "One or two sentences on what today's session covered.",
+    replayLink: "https://example.com/replay-link"
+  },
+
+  nextSession: {
+    date: "Month Day, Year, Time Zone",
+    note: "Anything the client should prep or bring to the next session.",
+    schedulingLink: "https://calendly.com/your-link"
+  },
+
+  // status: "done" | "current" | "upcoming"
+  roadmap: [
+    { phase: "Phase 1: Onboarding & Setup", status: "done", notes: "Kickoff, avatar/voice setup, goals confirmed." },
+    { phase: "Phase 2: First Build", status: "current", notes: "What's actively in progress right now." },
+    { phase: "Phase 3: Growth & Optimization", status: "upcoming", notes: "What comes next once Phase 2 wraps." }
+  ],
+
+  // type is a short label like "Training", "Video", "Resource", "Worksheet"
+  checklist: [
+    { type: "Training", label: "Example training title", link: "https://example.com/training-1", done: false },
+    { type: "Resource", label: "Example resource title", link: "https://example.com/resource-1", done: false }
+  ]
+};
+
+// --- Rendering (no need to edit below this line) ---
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.title = `VIP Dashboard — ${dashboardData.clientName}`;
+document.getElementById('vip-client-name').textContent = dashboardData.clientName;
+document.getElementById('vip-goal').textContent = dashboardData.goal;
+
+document.getElementById('vip-today-date').textContent = dashboardData.today.date;
+document.getElementById('vip-today-summary').textContent = dashboardData.today.summary;
+document.getElementById('vip-replay-link').href = dashboardData.today.replayLink;
+
+document.getElementById('vip-next-date').textContent = dashboardData.nextSession.date;
+document.getElementById('vip-next-note').textContent = dashboardData.nextSession.note;
+document.getElementById('vip-next-link').href = dashboardData.nextSession.schedulingLink;
+
+const roadmapEl = document.getElementById('vip-roadmap-steps');
+dashboardData.roadmap.forEach((step, i) => {
+  const statusLabel = { done: 'Done', current: 'In Progress', upcoming: 'Upcoming' }[step.status] || step.status;
+  const dotContent = step.status === 'done' ? '&#10003;' : (i + 1);
+  const div = document.createElement('div');
+  div.className = `roadmap-step is-${step.status}`;
+  div.innerHTML = `
+    <div class="roadmap-dot">${dotContent}</div>
+    <div class="roadmap-content">
+      <span class="roadmap-status">${statusLabel}</span>
+      <h3>${step.phase}</h3>
+      <p>${step.notes}</p>
+    </div>
+  `;
+  roadmapEl.appendChild(div);
+});
+
+const storageKey = `vip-checklist:${location.pathname}`;
+let savedState = {};
+try { savedState = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch (e) { savedState = {}; }
+
+const checklistEl = document.getElementById('vip-checklist-items');
+dashboardData.checklist.forEach((item, i) => {
+  const isChecked = savedState[i] !== undefined ? savedState[i] : item.done;
+  const row = document.createElement('label');
+  row.className = 'checklist-item' + (isChecked ? ' is-checked' : '');
+  row.innerHTML = `
+    <input type="checkbox" ${isChecked ? 'checked' : ''} data-index="${i}">
+    <span class="checklist-item-body">
+      <span class="checklist-item-type">${item.type}</span><br>
+      <a href="${item.link}" target="_blank" rel="noopener">${item.label}</a>
+    </span>
+  `;
+  const checkbox = row.querySelector('input');
+  checkbox.addEventListener('change', () => {
+    savedState[i] = checkbox.checked;
+    localStorage.setItem(storageKey, JSON.stringify(savedState));
+    row.classList.toggle('is-checked', checkbox.checked);
+  });
+  checklistEl.appendChild(row);
+});
+</script>
+
+</body>
+</html>

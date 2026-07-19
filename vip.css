@@ -1,0 +1,175 @@
+/* VIP Dashboard — additive styles, loaded alongside styles.css */
+
+.vip-header { background: rgba(250, 247, 242, 0.9); }
+.vip-tag {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  background: rgba(184, 134, 59, 0.12);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.vip-hero {
+  padding: 70px 0 40px;
+  text-align: center;
+}
+.vip-hero h1 { margin-bottom: 14px; }
+.vip-goal {
+  max-width: 640px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.vip-section { padding: 30px 0; }
+.vip-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.vip-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+.vip-card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+.vip-card-label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--accent-dark);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.vip-card p { color: var(--muted); }
+.vip-card .vip-date {
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Roadmap */
+.vip-roadmap { padding: 40px 0; }
+.roadmap-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 760px;
+  margin: 30px auto 0;
+}
+.roadmap-step {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 18px;
+  padding-bottom: 28px;
+  position: relative;
+}
+.roadmap-step:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 34px;
+  bottom: 0;
+  width: 2px;
+  background: var(--line);
+}
+.roadmap-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: var(--paper-dim);
+  border: 2px solid var(--line);
+  color: var(--muted);
+  z-index: 1;
+}
+.roadmap-step.is-done .roadmap-dot {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.roadmap-step.is-current .roadmap-dot {
+  border-color: var(--accent);
+  color: var(--accent-dark);
+  background: #fff;
+}
+.roadmap-content h3 { font-size: 1.05rem; margin-bottom: 4px; }
+.roadmap-status {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.is-done .roadmap-status { background: rgba(184, 134, 59, 0.15); color: var(--accent-dark); }
+.is-current .roadmap-status { background: var(--ink); color: #fff; }
+.is-upcoming .roadmap-status { background: var(--paper-dim); color: var(--muted); }
+.roadmap-content p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+/* Checklist */
+.vip-checklist { padding: 40px 0 80px; }
+.checklist-items {
+  max-width: 720px;
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.checklist-item input[type="checkbox"] {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+.checklist-item-body { flex: 1; }
+.checklist-item-type {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-dark);
+  margin-bottom: 4px;
+}
+.checklist-item-body a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.checklist-item-body a:hover { color: var(--accent-dark); text-decoration: underline; }
+.checklist-item.is-checked .checklist-item-body a {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+@media (max-width: 760px) {
+  .vip-grid { grid-template-columns: 1fr; }
+}

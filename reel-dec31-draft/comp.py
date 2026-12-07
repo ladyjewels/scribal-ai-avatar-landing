@@ -49,12 +49,15 @@ for i,c in enumerate(chunks):
     if i+1<len(chunks): en=min(en,chunks[i+1][0][0])
     caps.append((st,en,' '.join(x[2] for x in c).rstrip(',.')))
 json.dump({'ev':EV,'caps':caps},open(B+'/timing.json','w'),indent=1)
-fc=F(SANS,62)
+fc=F(SANS,82)
 def caption(img,t):
     for st,en,tx in caps:
         if st<=t<en:
-            d=ImageDraw.Draw(img); w=d.textlength(tx,font=fc)
-            d.text(((Wd-w)/2,1390),tx,font=fc,fill='white',stroke_width=6,stroke_fill='black')
+            d=ImageDraw.Draw(img); lines=[tx]
+            if d.textlength(tx,font=fc)>960:
+                p=tx.split(); k=len(p)//2 if len(p)>2 else 1; lines=[' '.join(p[:k]),' '.join(p[k:])]
+            for i,l in enumerate(lines):
+                w=d.textlength(l,font=fc); d.text(((Wd-w)/2,1360+i*100),l,font=fc,fill='white',stroke_width=8,stroke_fill='black')
 def zoom(img,z,cx=540,cy=960):
     if z<=1.001: return img
     w,h=Wd/z,Ht/z; x=min(max(cx-w/2,0),Wd-w); y=min(max(cy-h/2,0),Ht-h)
@@ -160,7 +163,7 @@ def frame(gi,fr):
             img=zoom(img,1.35 if t<T_YOUR else 1.0,540,700)
             if t>=T_COMMENT: boxlines(img,['COMMENT','BOOKBOUND'],1150,pop(t,T_COMMENT),MAG,'white',80)
             if t>=T_STICK:
-                k=min(1,(t-T_STICK)/0.6); sparkles(img,k,800,1150); paste_scaled(img,sticker,800,1150,pop(t,T_STICK,5/24),330)
+                k=min(1,(t-T_STICK)/0.6); sparkles(img,k,905,800); paste_scaled(img,sticker,905,800,pop(t,T_STICK,5/24),250)
     if not(sc==6 and t>=T_BRAND): caption(img,t)
     barwipe(img,t)
     return np.asarray(img.convert('RGB'))

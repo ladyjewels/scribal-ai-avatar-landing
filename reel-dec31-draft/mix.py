@@ -12,6 +12,6 @@ it=[(f'{A}/clip-01-vc.mp3',0,1.0,'atrim=1.2:5.616,asetpts=PTS-STARTPTS,'),
 for p in [t['corr'],t['text'],t['files'],t['time'],S[4]+2.1,S[5]+0.15]: it.append((f'{A}/sfx-pop.mp3',p,0.6,''))
 inp=' '.join(f'-i {f}' for f,*_ in it)
 fl=';'.join(f'[{i}:a]{x}volume={v},aresample=44100,adelay={int(p*1000)}:all=1[a{i}]' for i,(f,p,v,x) in enumerate(it))
-fl+=';'+''.join(f'[a{i}]' for i in range(len(it)))+f'amix=inputs={len(it)}:normalize=0:duration=longest,atrim=0:{END},alimiter=limit=0.95[a]'
-subprocess.run(f'ffmpeg -v error -y {inp} -filter_complex "{fl}" -map "[a]" -c:a aac -b:a 192k mix.m4a',shell=True,check=True)
+fl+=';'+''.join(f'[a{i}]' for i in range(len(it)))+f'amix=inputs={len(it)}:normalize=0:duration=longest,atrim=0:{END},loudnorm=I=-12.3:TP=-1.5:LRA=11[a]'
+subprocess.run(f'ffmpeg -v error -y {inp} -filter_complex "{fl}" -map "[a]" -ar 48000 -c:a aac -b:a 192k mix.m4a',shell=True,check=True)
 subprocess.run('ffmpeg -v error -y -i video.mp4 -i mix.m4a -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart draft.mp4',shell=True,check=True)

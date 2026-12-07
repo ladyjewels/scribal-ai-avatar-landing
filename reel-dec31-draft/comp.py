@@ -2,7 +2,7 @@ import numpy as np, subprocess, json, sys, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 R='/tmp/claude-0/s/124883650249/scratchpad/dec'; B=R+'/build'; A=R+'/audio'; G=R+'/gfx'
 FPS=24; Wd,Ht=1080,1920
-NF=[106,216,271,335,120,324,167]; ST=[sum(NF[:i]) for i in range(7)]; TOT=sum(NF)
+NF=[106,192,271,335,120,324,167]; ST=[sum(NF[:i]) for i in range(7)]; TOT=sum(NF)
 S=[s/FPS for s in ST]; END=TOT/FPS
 VO=0.2  # voiceover start offset inside each VO scene
 SERIF='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'; SANS='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -54,10 +54,10 @@ def caption(img,t):
     for st,en,tx in caps:
         if st<=t<en:
             d=ImageDraw.Draw(img); lines=[tx]
-            if d.textlength(tx,font=fc)>960:
+            if d.textlength(tx,font=fc)>900:
                 p=tx.split(); k=len(p)//2 if len(p)>2 else 1; lines=[' '.join(p[:k]),' '.join(p[k:])]
             for i,l in enumerate(lines):
-                w=d.textlength(l,font=fc); d.text(((Wd-w)/2,1360+i*100),l,font=fc,fill='white',stroke_width=8,stroke_fill='black')
+                w=d.textlength(l,font=fc); d.text(((Wd-w)/2,(1290 if len(lines)==1 else 1240)+i*100),l,font=fc,fill='white',stroke_width=8,stroke_fill='black')
 def zoom(img,z,cx=540,cy=960):
     if z<=1.001: return img
     w,h=Wd/z,Ht/z; x=min(max(cx-w/2,0),Wd-w); y=min(max(cy-h/2,0),Ht-h)
@@ -141,7 +141,7 @@ def frame(gi,fr):
         img=zoom(img,1.35 if lt>=2.0 else 1.0,540,700)
         boxlines(img,['WHAT IF','DECEMBER 31 COMES?'],1130,pop(lt,0.0),GOLD,PLUM,64)
     elif sc==1:
-        paste_scaled(img,card,700,330,pop(t,T_CORR,4/24),620)
+        paste_scaled(img,card,700,420,pop(t,T_CORR,4/24),620)
     elif sc==2:
         z=1.0+0.4*lt/(NF[2]/FPS)
         if t>=T_REL: z=z*1.45
@@ -150,10 +150,11 @@ def frame(gi,fr):
         lab=None
         for tt,tx in [(T_TEXT,'TEXT'),(T_FILES,'FILES'),(T_TIME,'TIMING')]:
             if t>=tt: lab=(tt,tx)
-        if lab: textbox(img,lab[1],300,pop(t,lab[0]),PLUM,110)
+        if lab: textbox(img,lab[1],340,pop(t,lab[0]),PLUM,110)
     elif sc==4:
         strike(img,min(1,max(0,(lt-1.0)/1.0)))
         newdate(img,pop(lt,2.1))
+        img=zoom(img,1.0+0.06*lt/5.0,540,800)
     elif sc==5:
         listpanel(img,pop(lt,0.15,4/24),1 if t>=T_CHOOSE else 0)
     elif sc==6:
@@ -161,7 +162,7 @@ def frame(gi,fr):
         else:
             mi=min(li,len(masks['07'])-1)
             img=zoom(img,1.35 if t<T_YOUR else 1.0,540,700)
-            if t>=T_COMMENT: boxlines(img,['COMMENT','BOOKBOUND'],1150,pop(t,T_COMMENT),MAG,'white',80)
+            if t>=T_COMMENT: boxlines(img,['COMMENT','BOOKBOUND'],1020,pop(t,T_COMMENT),MAG,'white',80)
             if t>=T_STICK:
                 k=min(1,(t-T_STICK)/0.6); sparkles(img,k,905,800); paste_scaled(img,sticker,905,800,pop(t,T_STICK,5/24),250)
     if not(sc==6 and t>=T_BRAND): caption(img,t)

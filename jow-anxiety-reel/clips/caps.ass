@@ -1,0 +1,62 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter ExtraBold,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,2,2,80,80,330,1
+Style: Box,Inter ExtraBold,76,&H0040123B,&H0040123B,&H0037AFD4,&H0037AFD4,1,0,0,0,100,100,0,0,3,22,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:01.40,Cap,,0,0,0,,IT'S 2 A.M.
+Dialogue: 0,0:00:01.60,0:00:03.40,Cap,,0,0,0,,HER BODY IS EXHAUSTED,
+Dialogue: 0,0:00:03.40,0:00:04.28,Cap,,0,0,0,,AND HER MIND IS
+Dialogue: 0,0:00:04.28,0:00:06.56,Cap,,0,0,0,,REPLAYING THE SAME CONVERSATION
+Dialogue: 0,0:00:06.56,0:00:08.50,Cap,,0,0,0,,FOR THE FORTIETH TIME.
+Dialogue: 0,0:00:08.85,0:00:10.19,Cap,,0,0,0,,ANXIETY TELLS HER A
+Dialogue: 0,0:00:10.19,0:00:11.71,Cap,,0,0,0,,STORY ABOUT A FUTURE
+Dialogue: 0,0:00:11.71,0:00:13.41,Cap,,0,0,0,,THAT HASN'T HAPPENED.
+Dialogue: 0,0:00:13.63,0:00:15.31,Cap,,0,0,0,,HER BODY BELIEVES IT.
+Dialogue: 0,0:00:15.57,0:00:17.15,Cap,,0,0,0,,THE OVERTHINKING MOVES OUT
+Dialogue: 0,0:00:17.15,0:00:18.23,Cap,,0,0,0,,OF HER HEAD AND
+Dialogue: 0,0:00:18.23,0:00:19.45,Cap,,0,0,0,,INTO HER CHEST.
+Dialogue: 0,0:00:19.38,0:00:21.24,Cap,,0,0,0,,HER BREATHING GETS SHALLOW.
+Dialogue: 0,0:00:21.32,0:00:22.70,Cap,,0,0,0,,HER SLEEP KEEPS GETTING
+Dialogue: 0,0:00:22.70,0:00:23.76,Cap,,0,0,0,,INTERRUPTED.
+Dialogue: 0,0:00:24.12,0:00:25.70,Cap,,0,0,0,,SHE WAKES UP TIRED
+Dialogue: 0,0:00:25.70,0:00:27.24,Cap,,0,0,0,,AFTER EIGHT HOURS IN
+Dialogue: 0,0:00:27.24,0:00:27.86,Cap,,0,0,0,,BED.
+Dialogue: 0,0:00:27.78,0:00:29.04,Cap,,0,0,0,,SOUND FAMILIAR?
+Dialogue: 0,0:00:29.90,0:00:31.06,Cap,,0,0,0,,THE SHIFT STARTS WHEN
+Dialogue: 0,0:00:31.06,0:00:32.28,Cap,,0,0,0,,YOU TREAT THIS AS
+Dialogue: 0,0:00:32.28,0:00:33.24,Cap,,0,0,0,,MORE THAN A MIND
+Dialogue: 0,0:00:33.24,0:00:34.08,Cap,,0,0,0,,PROBLEM.
+Dialogue: 0,0:00:34.40,0:00:35.78,Cap,,0,0,0,,YOUR BRAIN AND YOUR
+Dialogue: 0,0:00:35.78,0:00:37.52,Cap,,0,0,0,,SPIRIT ARE CONNECTED.
+Dialogue: 0,0:00:37.44,0:00:38.60,Cap,,0,0,0,,WHEN ONE CARRIES TOO
+Dialogue: 0,0:00:38.60,0:00:39.32,Cap,,0,0,0,,MUCH,
+Dialogue: 0,0:00:39.32,0:00:40.98,Cap,,0,0,0,,THE OTHER SUFFERS.
+Dialogue: 0,0:00:41.32,0:00:42.50,Cap,,0,0,0,,HEALING HAS TO REACH
+Dialogue: 0,0:00:42.50,0:00:43.58,Cap,,0,0,0,,YOUR THOUGHTS,
+Dialogue: 0,0:00:43.62,0:00:44.60,Cap,,0,0,0,,YOUR BODY,
+Dialogue: 0,0:00:44.74,0:00:45.88,Cap,,0,0,0,,AND YOUR SPIRIT.
+Dialogue: 0,0:00:45.76,0:00:47.98,Cap,,0,0,0,,1 PETER 5:7 SAYS,
+Dialogue: 0,0:00:48.06,0:00:49.92,Cap,,0,0,0,,"CASTING ALL YOUR ANXIETY
+Dialogue: 0,0:00:49.92,0:00:51.30,Cap,,0,0,0,,ON HIM BECAUSE HE
+Dialogue: 0,0:00:51.30,0:00:52.44,Cap,,0,0,0,,CARES FOR YOU."
+Dialogue: 0,0:00:52.76,0:00:53.64,Cap,,0,0,0,,THIS WEEK,
+Dialogue: 0,0:00:53.68,0:00:55.16,Cap,,0,0,0,,WRITE DOWN ONE THOUGHT
+Dialogue: 0,0:00:55.16,0:00:56.52,Cap,,0,0,0,,THAT KEEPS LOOPING.
+Dialogue: 0,0:00:56.74,0:00:57.46,Cap,,0,0,0,,READ IT OUT LOUD
+Dialogue: 0,0:00:57.46,0:00:58.50,Cap,,0,0,0,,TO GOD BEFORE YOU
+Dialogue: 0,0:00:58.50,0:00:59.98,Cap,,0,0,0,,TELL ANYONE ELSE.
+Dialogue: 0,0:01:01.03,0:01:02.19,Cap,,0,0,0,,THEN TAKE THREE SLOW
+Dialogue: 0,0:01:02.19,0:01:03.25,Cap,,0,0,0,,BREATHS WHILE YOU PRAY
+Dialogue: 0,0:01:03.25,0:01:03.83,Cap,,0,0,0,,IT.
+Dialogue: 0,0:01:04.37,0:01:05.25,Cap,,0,0,0,,FOLLOW ME,
+Dialogue: 0,0:01:05.25,0:01:06.15,Cap,,0,0,0,,AND LET'S WALK THIS
+Dialogue: 0,0:01:06.15,0:01:07.59,Cap,,0,0,0,,HEALING JOURNEY TOGETHER.
+Dialogue: 1,0:00:00.00,0:00:08.75,Box,,0,0,0,,{\pos(540,1060)}Anxiety Is Lying to You
+Dialogue: 1,0:01:03.25,0:01:07.77,Box,,0,0,0,,{\pos(540,1150)}Follow for more

@@ -1,0 +1,8 @@
+file 'slow/seg-scene-01.mp4'
+file 'slow/seg-scene-02.mp4'
+file 'slow/seg-scene-03.mp4'
+file 'slow/seg-scene-04.mp4'
+file 'slow/seg-scene-05.mp4'
+file 'slow/seg-scene-06a.mp4'
+file 'slow/seg-scene-06b.mp4'
+file 'slow/seg-scene-07.mp4'

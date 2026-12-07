@@ -137,7 +137,7 @@ def frame(gi,fr):
     t=gi/FPS; sc=max(i for i in range(7) if ST[i]<=gi); li=gi-ST[sc]; lt=li/FPS
     img=Image.fromarray(fr).convert('RGBA')
     if sc==0:
-        mi=min(int(round((1.2+lt)*24)),len(masks['01'])-1)
+        mi=min(int(round((1.05+lt)*24)),len(masks['01'])-1)
         img=zoom(img,1.35 if lt>=2.0 else 1.0,540,700)
         boxlines(img,['WHAT IF','DECEMBER 31 COMES?'],1130,pop(lt,0.0),GOLD,PLUM,64)
     elif sc==1:

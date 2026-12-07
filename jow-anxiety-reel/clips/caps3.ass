@@ -1,0 +1,172 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins ExtraBold,98,&H00FFFFFF,&H00FFFFFF,&H00380B48,&H90000000,0,0,0,0,100,100,1,0,1,7,4,2,70,70,330,1
+Style: Cap7,Poppins ExtraBold,86,&H00FFFFFF,&H00FFFFFF,&H00380B48,&H90000000,0,0,0,0,100,100,1,0,1,7,4,5,70,70,0,1
+Style: Box,Poppins ExtraBold,74,&H00380B48,&H00380B48,&H0037AFD4,&H0037AFD4,0,0,0,0,100,100,1,0,3,24,0,5,70,70,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:00.40,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}IT'S{\c&H00FFFFFF&\fscx100\fscy100} 2 A.M.
+Dialogue: 0,0:00:00.40,0:00:00.62,Cap,,0,0,0,,IT'S {\c&H00A6B210&\fscx114\fscy114}2{\c&H00FFFFFF&\fscx100\fscy100} A.M.
+Dialogue: 0,0:00:00.62,0:00:01.50,Cap,,0,0,0,,IT'S 2 {\c&H00A6B210&\fscx114\fscy114}A.M.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.60,0:00:01.80,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} BODY IS
+Dialogue: 0,0:00:01.80,0:00:02.16,Cap,,0,0,0,,HER {\c&H00A6B210&\fscx114\fscy114}BODY{\c&H00FFFFFF&\fscx100\fscy100} IS
+Dialogue: 0,0:00:02.16,0:00:02.30,Cap,,0,0,0,,HER BODY {\c&H00A6B210&\fscx114\fscy114}IS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.30,0:00:03.40,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}EXHAUSTED,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.40,0:00:03.54,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}AND{\c&H00FFFFFF&\fscx100\fscy100} HER MIND
+Dialogue: 0,0:00:03.54,0:00:03.76,Cap,,0,0,0,,AND {\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} MIND
+Dialogue: 0,0:00:03.76,0:00:04.16,Cap,,0,0,0,,AND HER {\c&H00A6B210&\fscx114\fscy114}MIND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.16,0:00:04.28,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}IS{\c&H00FFFFFF&\fscx100\fscy100} REPLAYING THE
+Dialogue: 0,0:00:04.28,0:00:04.74,Cap,,0,0,0,,IS {\c&H00A6B210&\fscx114\fscy114}REPLAYING{\c&H00FFFFFF&\fscx100\fscy100} THE
+Dialogue: 0,0:00:04.74,0:00:05.00,Cap,,0,0,0,,IS REPLAYING {\c&H00A6B210&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.00,0:00:05.38,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}SAME{\c&H00FFFFFF&\fscx100\fscy100} CONVERSATION
+Dialogue: 0,0:00:05.38,0:00:06.56,Cap,,0,0,0,,SAME {\c&H00A6B210&\fscx114\fscy114}CONVERSATION{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.56,0:00:06.74,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}FOR{\c&H00FFFFFF&\fscx100\fscy100} THE FORTIETH
+Dialogue: 0,0:00:06.74,0:00:06.98,Cap,,0,0,0,,FOR {\c&H00A6B210&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} FORTIETH
+Dialogue: 0,0:00:06.98,0:00:07.76,Cap,,0,0,0,,FOR THE {\c&H00A6B210&\fscx114\fscy114}FORTIETH{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.76,0:00:08.60,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}TIME.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.85,0:00:09.55,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}ANXIETY{\c&H00FFFFFF&\fscx100\fscy100} TELLS HER
+Dialogue: 0,0:00:09.55,0:00:09.87,Cap,,0,0,0,,ANXIETY {\c&H00A6B210&\fscx114\fscy114}TELLS{\c&H00FFFFFF&\fscx100\fscy100} HER
+Dialogue: 0,0:00:09.87,0:00:10.01,Cap,,0,0,0,,ANXIETY TELLS {\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.01,0:00:10.19,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100} STORY ABOUT
+Dialogue: 0,0:00:10.19,0:00:10.65,Cap,,0,0,0,,A {\c&H00A6B210&\fscx114\fscy114}STORY{\c&H00FFFFFF&\fscx100\fscy100} ABOUT
+Dialogue: 0,0:00:10.65,0:00:10.87,Cap,,0,0,0,,A STORY {\c&H00A6B210&\fscx114\fscy114}ABOUT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.87,0:00:11.01,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100} FUTURE THAT
+Dialogue: 0,0:00:11.01,0:00:11.71,Cap,,0,0,0,,A {\c&H00A6B210&\fscx114\fscy114}FUTURE{\c&H00FFFFFF&\fscx100\fscy100} THAT
+Dialogue: 0,0:00:11.71,0:00:11.97,Cap,,0,0,0,,A FUTURE {\c&H00A6B210&\fscx114\fscy114}THAT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.97,0:00:12.51,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HASN'T{\c&H00FFFFFF&\fscx100\fscy100} HAPPENED.
+Dialogue: 0,0:00:12.51,0:00:13.51,Cap,,0,0,0,,HASN'T {\c&H00A6B210&\fscx114\fscy114}HAPPENED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.63,0:00:13.85,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} BODY BELIEVES
+Dialogue: 0,0:00:13.85,0:00:14.19,Cap,,0,0,0,,HER {\c&H00A6B210&\fscx114\fscy114}BODY{\c&H00FFFFFF&\fscx100\fscy100} BELIEVES
+Dialogue: 0,0:00:14.19,0:00:14.71,Cap,,0,0,0,,HER BODY {\c&H00A6B210&\fscx114\fscy114}BELIEVES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:14.71,0:00:15.41,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}IT.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.57,0:00:15.83,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} OVERTHINKING
+Dialogue: 0,0:00:15.83,0:00:16.63,Cap,,0,0,0,,THE {\c&H00A6B210&\fscx114\fscy114}OVERTHINKING{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.63,0:00:16.99,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}MOVES{\c&H00FFFFFF&\fscx100\fscy100} OUT OF
+Dialogue: 0,0:00:16.99,0:00:17.15,Cap,,0,0,0,,MOVES {\c&H00A6B210&\fscx114\fscy114}OUT{\c&H00FFFFFF&\fscx100\fscy100} OF
+Dialogue: 0,0:00:17.15,0:00:17.25,Cap,,0,0,0,,MOVES OUT {\c&H00A6B210&\fscx114\fscy114}OF{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.25,0:00:17.41,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} HEAD AND
+Dialogue: 0,0:00:17.41,0:00:18.01,Cap,,0,0,0,,HER {\c&H00A6B210&\fscx114\fscy114}HEAD{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:18.01,0:00:18.23,Cap,,0,0,0,,HER HEAD {\c&H00A6B210&\fscx114\fscy114}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.23,0:00:18.53,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}INTO{\c&H00FFFFFF&\fscx100\fscy100} HER CHEST.
+Dialogue: 0,0:00:18.53,0:00:18.75,Cap,,0,0,0,,INTO {\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} CHEST.
+Dialogue: 0,0:00:18.75,0:00:19.55,Cap,,0,0,0,,INTO HER {\c&H00A6B210&\fscx114\fscy114}CHEST.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.38,0:00:19.56,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} BREATHING GETS
+Dialogue: 0,0:00:19.56,0:00:20.08,Cap,,0,0,0,,HER {\c&H00A6B210&\fscx114\fscy114}BREATHING{\c&H00FFFFFF&\fscx100\fscy100} GETS
+Dialogue: 0,0:00:20.08,0:00:20.34,Cap,,0,0,0,,HER BREATHING {\c&H00A6B210&\fscx114\fscy114}GETS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.34,0:00:21.32,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}SHALLOW.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.32,0:00:21.62,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HER{\c&H00FFFFFF&\fscx100\fscy100} SLEEP KEEPS
+Dialogue: 0,0:00:21.62,0:00:22.12,Cap,,0,0,0,,HER {\c&H00A6B210&\fscx114\fscy114}SLEEP{\c&H00FFFFFF&\fscx100\fscy100} KEEPS
+Dialogue: 0,0:00:22.12,0:00:22.42,Cap,,0,0,0,,HER SLEEP {\c&H00A6B210&\fscx114\fscy114}KEEPS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.42,0:00:22.70,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}GETTING{\c&H00FFFFFF&\fscx100\fscy100} INTERRUPTED.
+Dialogue: 0,0:00:22.70,0:00:23.86,Cap,,0,0,0,,GETTING {\c&H00A6B210&\fscx114\fscy114}INTERRUPTED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.12,0:00:24.30,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}SHE{\c&H00FFFFFF&\fscx100\fscy100} WAKES UP
+Dialogue: 0,0:00:24.30,0:00:24.58,Cap,,0,0,0,,SHE {\c&H00A6B210&\fscx114\fscy114}WAKES{\c&H00FFFFFF&\fscx100\fscy100} UP
+Dialogue: 0,0:00:24.58,0:00:24.80,Cap,,0,0,0,,SHE WAKES {\c&H00A6B210&\fscx114\fscy114}UP{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.80,0:00:25.70,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}TIRED{\c&H00FFFFFF&\fscx100\fscy100} AFTER EIGHT
+Dialogue: 0,0:00:25.70,0:00:26.10,Cap,,0,0,0,,TIRED {\c&H00A6B210&\fscx114\fscy114}AFTER{\c&H00FFFFFF&\fscx100\fscy100} EIGHT
+Dialogue: 0,0:00:26.10,0:00:26.44,Cap,,0,0,0,,TIRED AFTER {\c&H00A6B210&\fscx114\fscy114}EIGHT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.44,0:00:27.06,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HOURS{\c&H00FFFFFF&\fscx100\fscy100} IN BED.
+Dialogue: 0,0:00:27.06,0:00:27.24,Cap,,0,0,0,,HOURS {\c&H00A6B210&\fscx114\fscy114}IN{\c&H00FFFFFF&\fscx100\fscy100} BED.
+Dialogue: 0,0:00:27.24,0:00:27.96,Cap,,0,0,0,,HOURS IN {\c&H00A6B210&\fscx114\fscy114}BED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:27.78,0:00:28.14,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}SOUND{\c&H00FFFFFF&\fscx100\fscy100} FAMILIAR?
+Dialogue: 0,0:00:28.14,0:00:29.14,Cap,,0,0,0,,SOUND {\c&H00A6B210&\fscx114\fscy114}FAMILIAR?{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.90,0:00:30.08,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} SHIFT STARTS
+Dialogue: 0,0:00:30.08,0:00:30.46,Cap,,0,0,0,,THE {\c&H00A6B210&\fscx114\fscy114}SHIFT{\c&H00FFFFFF&\fscx100\fscy100} STARTS
+Dialogue: 0,0:00:30.46,0:00:30.88,Cap,,0,0,0,,THE SHIFT {\c&H00A6B210&\fscx114\fscy114}STARTS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:30.88,0:00:31.06,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}WHEN{\c&H00FFFFFF&\fscx100\fscy100} YOU TREAT
+Dialogue: 0,0:00:31.06,0:00:31.28,Cap,,0,0,0,,WHEN {\c&H00A6B210&\fscx114\fscy114}YOU{\c&H00FFFFFF&\fscx100\fscy100} TREAT
+Dialogue: 0,0:00:31.28,0:00:31.68,Cap,,0,0,0,,WHEN YOU {\c&H00A6B210&\fscx114\fscy114}TREAT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.68,0:00:32.02,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THIS{\c&H00FFFFFF&\fscx100\fscy100} AS MORE
+Dialogue: 0,0:00:32.02,0:00:32.28,Cap,,0,0,0,,THIS {\c&H00A6B210&\fscx114\fscy114}AS{\c&H00FFFFFF&\fscx100\fscy100} MORE
+Dialogue: 0,0:00:32.28,0:00:32.60,Cap,,0,0,0,,THIS AS {\c&H00A6B210&\fscx114\fscy114}MORE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.60,0:00:32.76,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THAN{\c&H00FFFFFF&\fscx100\fscy100} A MIND
+Dialogue: 0,0:00:32.76,0:00:32.88,Cap,,0,0,0,,THAN {\c&H00A6B210&\fscx114\fscy114}A{\c&H00FFFFFF&\fscx100\fscy100} MIND
+Dialogue: 0,0:00:32.88,0:00:33.24,Cap,,0,0,0,,THAN A {\c&H00A6B210&\fscx114\fscy114}MIND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:33.24,0:00:34.18,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}PROBLEM.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.40,0:00:34.66,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100} BRAIN AND
+Dialogue: 0,0:00:34.66,0:00:35.30,Cap,,0,0,0,,YOUR {\c&H00A6B210&\fscx114\fscy114}BRAIN{\c&H00FFFFFF&\fscx100\fscy100} AND
+Dialogue: 0,0:00:35.30,0:00:35.50,Cap,,0,0,0,,YOUR BRAIN {\c&H00A6B210&\fscx114\fscy114}AND{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.50,0:00:35.78,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100} SPIRIT ARE
+Dialogue: 0,0:00:35.78,0:00:36.38,Cap,,0,0,0,,YOUR {\c&H00A6B210&\fscx114\fscy114}SPIRIT{\c&H00FFFFFF&\fscx100\fscy100} ARE
+Dialogue: 0,0:00:36.38,0:00:36.58,Cap,,0,0,0,,YOUR SPIRIT {\c&H00A6B210&\fscx114\fscy114}ARE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.58,0:00:37.62,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}CONNECTED.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:37.44,0:00:37.68,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}WHEN{\c&H00FFFFFF&\fscx100\fscy100} ONE CARRIES
+Dialogue: 0,0:00:37.68,0:00:37.98,Cap,,0,0,0,,WHEN {\c&H00A6B210&\fscx114\fscy114}ONE{\c&H00FFFFFF&\fscx100\fscy100} CARRIES
+Dialogue: 0,0:00:37.98,0:00:38.40,Cap,,0,0,0,,WHEN ONE {\c&H00A6B210&\fscx114\fscy114}CARRIES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.40,0:00:38.60,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}TOO{\c&H00FFFFFF&\fscx100\fscy100} MUCH,
+Dialogue: 0,0:00:38.60,0:00:39.32,Cap,,0,0,0,,TOO {\c&H00A6B210&\fscx114\fscy114}MUCH,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.32,0:00:39.58,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THE{\c&H00FFFFFF&\fscx100\fscy100} OTHER SUFFERS.
+Dialogue: 0,0:00:39.58,0:00:40.02,Cap,,0,0,0,,THE {\c&H00A6B210&\fscx114\fscy114}OTHER{\c&H00FFFFFF&\fscx100\fscy100} SUFFERS.
+Dialogue: 0,0:00:40.02,0:00:41.08,Cap,,0,0,0,,THE OTHER {\c&H00A6B210&\fscx114\fscy114}SUFFERS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:41.32,0:00:42.00,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}HEALING{\c&H00FFFFFF&\fscx100\fscy100} HAS TO
+Dialogue: 0,0:00:42.00,0:00:42.20,Cap,,0,0,0,,HEALING {\c&H00A6B210&\fscx114\fscy114}HAS{\c&H00FFFFFF&\fscx100\fscy100} TO
+Dialogue: 0,0:00:42.20,0:00:42.32,Cap,,0,0,0,,HEALING HAS {\c&H00A6B210&\fscx114\fscy114}TO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:42.32,0:00:42.50,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}REACH{\c&H00FFFFFF&\fscx100\fscy100} YOUR THOUGHTS,
+Dialogue: 0,0:00:42.50,0:00:42.70,Cap,,0,0,0,,REACH {\c&H00A6B210&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100} THOUGHTS,
+Dialogue: 0,0:00:42.70,0:00:43.62,Cap,,0,0,0,,REACH YOUR {\c&H00A6B210&\fscx114\fscy114}THOUGHTS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:43.62,0:00:43.84,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100} BODY,
+Dialogue: 0,0:00:43.84,0:00:44.70,Cap,,0,0,0,,YOUR {\c&H00A6B210&\fscx114\fscy114}BODY,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:44.74,0:00:45.02,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}AND{\c&H00FFFFFF&\fscx100\fscy100} YOUR SPIRIT.
+Dialogue: 0,0:00:45.02,0:00:45.22,Cap,,0,0,0,,AND {\c&H00A6B210&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100} SPIRIT.
+Dialogue: 0,0:00:45.22,0:00:45.98,Cap,,0,0,0,,AND YOUR {\c&H00A6B210&\fscx114\fscy114}SPIRIT.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:45.76,0:00:46.08,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}1{\c&H00FFFFFF&\fscx100\fscy100} PETER 5:7
+Dialogue: 0,0:00:46.08,0:00:46.44,Cap,,0,0,0,,1 {\c&H00A6B210&\fscx114\fscy114}PETER{\c&H00FFFFFF&\fscx100\fscy100} 5:7
+Dialogue: 0,0:00:46.44,0:00:47.18,Cap,,0,0,0,,1 PETER {\c&H00A6B210&\fscx114\fscy114}5:7{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:47.18,0:00:48.06,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}SAYS,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:48.06,0:00:48.82,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}"CASTING{\c&H00FFFFFF&\fscx100\fscy100} ALL YOUR
+Dialogue: 0,0:00:48.82,0:00:49.16,Cap,,0,0,0,,"CASTING {\c&H00A6B210&\fscx114\fscy114}ALL{\c&H00FFFFFF&\fscx100\fscy100} YOUR
+Dialogue: 0,0:00:49.16,0:00:49.30,Cap,,0,0,0,,"CASTING ALL {\c&H00A6B210&\fscx114\fscy114}YOUR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:49.30,0:00:49.92,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}ANXIETY{\c&H00FFFFFF&\fscx100\fscy100} ON HIM
+Dialogue: 0,0:00:49.92,0:00:50.10,Cap,,0,0,0,,ANXIETY {\c&H00A6B210&\fscx114\fscy114}ON{\c&H00FFFFFF&\fscx100\fscy100} HIM
+Dialogue: 0,0:00:50.10,0:00:50.80,Cap,,0,0,0,,ANXIETY ON {\c&H00A6B210&\fscx114\fscy114}HIM{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:50.80,0:00:51.14,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}BECAUSE{\c&H00FFFFFF&\fscx100\fscy100} HE CARES
+Dialogue: 0,0:00:51.14,0:00:51.30,Cap,,0,0,0,,BECAUSE {\c&H00A6B210&\fscx114\fscy114}HE{\c&H00FFFFFF&\fscx100\fscy100} CARES
+Dialogue: 0,0:00:51.30,0:00:51.66,Cap,,0,0,0,,BECAUSE HE {\c&H00A6B210&\fscx114\fscy114}CARES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:51.66,0:00:51.90,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}FOR{\c&H00FFFFFF&\fscx100\fscy100} YOU."
+Dialogue: 0,0:00:51.90,0:00:52.54,Cap,,0,0,0,,FOR {\c&H00A6B210&\fscx114\fscy114}YOU."{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:52.76,0:00:53.02,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THIS{\c&H00FFFFFF&\fscx100\fscy100} WEEK,
+Dialogue: 0,0:00:53.02,0:00:53.68,Cap,,0,0,0,,THIS {\c&H00A6B210&\fscx114\fscy114}WEEK,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:53.68,0:00:54.04,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}WRITE{\c&H00FFFFFF&\fscx100\fscy100} DOWN ONE
+Dialogue: 0,0:00:54.04,0:00:54.50,Cap,,0,0,0,,WRITE {\c&H00A6B210&\fscx114\fscy114}DOWN{\c&H00FFFFFF&\fscx100\fscy100} ONE
+Dialogue: 0,0:00:54.50,0:00:54.78,Cap,,0,0,0,,WRITE DOWN {\c&H00A6B210&\fscx114\fscy114}ONE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:54.78,0:00:55.16,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}THOUGHT{\c&H00FFFFFF&\fscx100\fscy100} THAT KEEPS
+Dialogue: 0,0:00:55.16,0:00:55.38,Cap,,0,0,0,,THOUGHT {\c&H00A6B210&\fscx114\fscy114}THAT{\c&H00FFFFFF&\fscx100\fscy100} KEEPS
+Dialogue: 0,0:00:55.38,0:00:55.74,Cap,,0,0,0,,THOUGHT THAT {\c&H00A6B210&\fscx114\fscy114}KEEPS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:55.74,0:00:56.62,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}LOOPING.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:56.74,0:00:56.90,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}READ{\c&H00FFFFFF&\fscx100\fscy100} IT OUT
+Dialogue: 0,0:00:56.90,0:00:57.02,Cap,,0,0,0,,READ {\c&H00A6B210&\fscx114\fscy114}IT{\c&H00FFFFFF&\fscx100\fscy100} OUT
+Dialogue: 0,0:00:57.02,0:00:57.18,Cap,,0,0,0,,READ IT {\c&H00A6B210&\fscx114\fscy114}OUT{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:57.18,0:00:57.46,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}LOUD{\c&H00FFFFFF&\fscx100\fscy100} TO GOD
+Dialogue: 0,0:00:57.46,0:00:57.60,Cap,,0,0,0,,LOUD {\c&H00A6B210&\fscx114\fscy114}TO{\c&H00FFFFFF&\fscx100\fscy100} GOD
+Dialogue: 0,0:00:57.60,0:00:57.98,Cap,,0,0,0,,LOUD TO {\c&H00A6B210&\fscx114\fscy114}GOD{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:57.98,0:00:58.34,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}BEFORE{\c&H00FFFFFF&\fscx100\fscy100} YOU TELL
+Dialogue: 0,0:00:58.34,0:00:58.50,Cap,,0,0,0,,BEFORE {\c&H00A6B210&\fscx114\fscy114}YOU{\c&H00FFFFFF&\fscx100\fscy100} TELL
+Dialogue: 0,0:00:58.50,0:00:58.92,Cap,,0,0,0,,BEFORE YOU {\c&H00A6B210&\fscx114\fscy114}TELL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:58.92,0:00:59.36,Cap,,0,0,0,,{\c&H00A6B210&\fscx114\fscy114}ANYONE{\c&H00FFFFFF&\fscx100\fscy100} ELSE.
+Dialogue: 0,0:00:59.36,0:01:00.08,Cap,,0,0,0,,ANYONE {\c&H00A6B210&\fscx114\fscy114}ELSE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:01.03,0:01:01.25,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}THEN{\c&H00FFFFFF&\fscx100\fscy100} TAKE THREE
+Dialogue: 0,0:01:01.25,0:01:01.53,Cap7,,0,0,0,,{\pos(540,1310)}THEN {\c&H00A6B210&\fscx114\fscy114}TAKE{\c&H00FFFFFF&\fscx100\fscy100} THREE
+Dialogue: 0,0:01:01.53,0:01:01.91,Cap7,,0,0,0,,{\pos(540,1310)}THEN TAKE {\c&H00A6B210&\fscx114\fscy114}THREE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:01.91,0:01:02.19,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}SLOW{\c&H00FFFFFF&\fscx100\fscy100} BREATHS WHILE
+Dialogue: 0,0:01:02.19,0:01:02.63,Cap7,,0,0,0,,{\pos(540,1310)}SLOW {\c&H00A6B210&\fscx114\fscy114}BREATHS{\c&H00FFFFFF&\fscx100\fscy100} WHILE
+Dialogue: 0,0:01:02.63,0:01:02.83,Cap7,,0,0,0,,{\pos(540,1310)}SLOW BREATHS {\c&H00A6B210&\fscx114\fscy114}WHILE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:02.83,0:01:02.99,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}YOU{\c&H00FFFFFF&\fscx100\fscy100} PRAY IT.
+Dialogue: 0,0:01:02.99,0:01:03.25,Cap7,,0,0,0,,{\pos(540,1310)}YOU {\c&H00A6B210&\fscx114\fscy114}PRAY{\c&H00FFFFFF&\fscx100\fscy100} IT.
+Dialogue: 0,0:01:03.25,0:01:03.93,Cap7,,0,0,0,,{\pos(540,1310)}YOU PRAY {\c&H00A6B210&\fscx114\fscy114}IT.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:04.37,0:01:04.73,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}FOLLOW{\c&H00FFFFFF&\fscx100\fscy100} ME,
+Dialogue: 0,0:01:04.73,0:01:05.25,Cap7,,0,0,0,,{\pos(540,1310)}FOLLOW {\c&H00A6B210&\fscx114\fscy114}ME,{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:05.25,0:01:05.41,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}AND{\c&H00FFFFFF&\fscx100\fscy100} LET'S WALK
+Dialogue: 0,0:01:05.41,0:01:05.67,Cap7,,0,0,0,,{\pos(540,1310)}AND {\c&H00A6B210&\fscx114\fscy114}LET'S{\c&H00FFFFFF&\fscx100\fscy100} WALK
+Dialogue: 0,0:01:05.67,0:01:05.95,Cap7,,0,0,0,,{\pos(540,1310)}AND LET'S {\c&H00A6B210&\fscx114\fscy114}WALK{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:05.95,0:01:06.15,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}THIS{\c&H00FFFFFF&\fscx100\fscy100} HEALING JOURNEY
+Dialogue: 0,0:01:06.15,0:01:06.53,Cap7,,0,0,0,,{\pos(540,1310)}THIS {\c&H00A6B210&\fscx114\fscy114}HEALING{\c&H00FFFFFF&\fscx100\fscy100} JOURNEY
+Dialogue: 0,0:01:06.53,0:01:06.87,Cap7,,0,0,0,,{\pos(540,1310)}THIS HEALING {\c&H00A6B210&\fscx114\fscy114}JOURNEY{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:01:06.87,0:01:07.69,Cap7,,0,0,0,,{\pos(540,1310)}{\c&H00A6B210&\fscx114\fscy114}TOGETHER.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 1,0:00:00.00,0:00:08.75,Box,,0,0,0,,{\pos(540,250)\fad(250,250)}Anxiety Is Lying to You
+Dialogue: 1,0:01:03.25,0:01:07.77,Box,,0,0,0,,{\pos(540,1150)\fad(200,0)}Follow for more
